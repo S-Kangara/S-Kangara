@@ -31,7 +31,7 @@ class SKangara:
 **// Networking**
 
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-Learning-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![CCNA](https://img.shields.io/badge/CCNA-In%20Progress-2f6fd0?style=flat-square)
 
 **// Cloud**
@@ -40,8 +40,8 @@ class SKangara:
 
 **// Systems and Scripting**
 
-![Linux](https://img.shields.io/badge/Linux-333?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-Learning-333?style=flat-square&logo=linux&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-Learning-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 **// Tools**
@@ -53,8 +53,19 @@ class SKangara:
 
 ## 🗺️ Roadmap Progress
 
+*Started Nov 30, 2026. Target: finish by May 30, 2027.*
+
 | Phase | Focus | Status |
 |---|---|---|
+| 1 | Networking foundations: network basics, OSI, IPv4, subnetting, Ethernet | 🔄 In progress |
+| 2 | CCNA core: VLAN, STP, routing, OSPF, DHCP, NAT, ACL, IPv6 | ⏳ Next |
+| 3 | Project 1 (Small Office Network) and CCNA consolidation | ⏳ Planned |
+| 4 | Troubleshooting, Wireshark, Linux networking | ⏳ Planned |
+| 5 | Network security basics and Project 2 (Multi-VLAN) | ⏳ Planned |
+| 6 | AWS networking (VPC, routing, load balancers) and Project 3 | ⏳ Planned |
+| 7 | CV, interview prep, internship applications | ⏳ Planned |
+
+---|---|---|
 | 1 | Networking foundation (OSI, TCP/IP, IPv4, MAC/ARP) | ✅ Done |
 | 2 | CCNA core: VLAN, routing, OSPF, DHCP, NAT, ACL | 🔄 In progress |
 | 3 | Troubleshooting, Wireshark, Linux networking | ⏳ Next |
