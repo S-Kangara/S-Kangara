@@ -51,29 +51,6 @@ class SKangara:
 
 ---
 
-## 🗺️ Roadmap Progress
-
-*Started Nov 30, 2026. Target: finish by May 30, 2027.*
-
-| Phase | Focus | Status |
-|---|---|---|
-| 1 | Networking foundations: network basics, OSI, IPv4, subnetting, Ethernet | 🔄 In progress |
-| 2 | CCNA core: VLAN, STP, routing, OSPF, DHCP, NAT, ACL, IPv6 | ⏳ Next |
-| 3 | Project 1 (Small Office Network) and CCNA consolidation | ⏳ Planned |
-| 4 | Troubleshooting, Wireshark, Linux networking | ⏳ Planned |
-| 5 | Network security basics and Project 2 (Multi-VLAN) | ⏳ Planned |
-| 6 | AWS networking (VPC, routing, load balancers) and Project 3 | ⏳ Planned |
-| 7 | CV, interview prep, internship applications | ⏳ Planned |
-
----|---|---|
-| 1 | Networking foundation (OSI, TCP/IP, IPv4, MAC/ARP) | ✅ Done |
-| 2 | CCNA core: VLAN, routing, OSPF, DHCP, NAT, ACL | 🔄 In progress |
-| 3 | Troubleshooting, Wireshark, Linux networking | ⏳ Next |
-| 4 | AWS networking (VPC, routing, load balancers) | ⏳ Planned |
-| 5 | CV, interview prep, internship applications | ⏳ Planned |
-
----
-
 ## 📁 Projects
 
 | Project | Skills | Status |
