@@ -1,59 +1,60 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=190&section=header&text=S.%20Kangara&fontSize=46&fontColor=ffffff&desc=Aspiring%20Cloud%20Network%20Engineer%20%7C%20CCNA%20%2B%20AWS%20Networking&descSize=16&descAlignY=66" width="100%" alt="S. Kangara banner"/>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=100000&color=00C2FF&center=true&vCenter=true&width=800&lines=Hello+there!+I'm+Sathsarani+Kangara&loop=false" alt="Typing SVG" />
+</div>
 
 ---
 
-## ⚡ Currently Focused On
+<h3 align="center">👨‍💻 About Me</h3>
 
-```python
-class SKangara:
-    university = "Eastern University, Sri Lanka 🇱🇰"
-    degree     = "BSc Computer Science"
-    learning   = ["CCNA", "Packet Tracer", "Wireshark", "Linux Networking", "AWS VPC"]
-    goal       = "Become a Cloud Network Engineer"
-    contact    = "prabodhiyakangara@gmail.com"
-```
+<p align="center">
+  I am an aspiring <b>Cloud Network Engineer</b> from Sri Lanka 🇱🇰, currently studying BSc Computer Science at Eastern University. <br/>
+  I love documenting my labs, breaking topologies, and fixing them while learning CCNA and AWS.
+</p>
 
 ---
 
-## 🧑‍💻 About Me
+<h3 align="center">🎓 Education & 🎯 Current Focus</h3>
 
-| | |
-|---|---|
-| 🎓 | BSc Computer Science, Eastern University, Sri Lanka |
-| 🌐 | Learning Network Engineering: CCNA core, troubleshooting, AWS networking |
-| 🗂️ | Documenting every lab, with topology, configs and fixes, in [networking-journey](https://github.com/S-Kangara/networking-journey) |
-| 📫 | Reach me: [prabodhiyakangara@gmail.com](mailto:prabodhiyakangara@gmail.com) |
+<div align="center">
+  
+| 🎓 **Education** | 🎯 **Currently Learning** |
+| :--- | :--- |
+| **BSc Computer Science** <br/> Eastern University, Sri Lanka | 🌐 **Networking:** CCNA, Cisco Packet Tracer, Wireshark <br/> ☁️ **Cloud:** AWS VPC <br/> 🐧 **SysAdmin:** Linux, Bash, Python |
 
----
-
-## 🛠️ Tech Stack
-
-**// Networking**
-
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-Learning-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![CCNA](https://img.shields.io/badge/CCNA-In%20Progress-2f6fd0?style=flat-square)
-
-**// Cloud**
-
-![AWS](https://img.shields.io/badge/AWS%20VPC-Learning-FF9900?style=flat-square)
-
-**// Systems and Scripting**
-
-![Linux](https://img.shields.io/badge/Linux-Learning-333?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-Learning-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-**// Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+</div>
 
 ---
 
-## 🌍 Connect With Me
+<h3 align="center">🛠️ Tech Stack</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-m-s-p-k-kangara-7245b6335/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prabodhiyakangara@gmail.com)
+<div align="center">
+  <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=110&section=footer" width="100%" alt="footer"/>
+---
+
+<h3 align="center">📫 Connect With Me</h3>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/k-m-s-p-k-kangara-7245b6335/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:prabodhiyakangara@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/S-Kangara/networking-journey" target="_blank">
+    <img src="https://img.shields.io/badge/My%20Labs-181717?style=for-the-badge&logo=github&logoColor=white" alt="Labs"/>
+  </a>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,10,30&height=100&section=footer" width="100%" alt="footer"/>
+</div>
