@@ -51,34 +51,6 @@ class SKangara:
 
 ---
 
-## 🗺️ Roadmap Progress
-
-*Started Dec 9, 2026. Applying for network internships from March 2027, aiming to start one around July 2027. Studying the full CCNA syllabus; exam date to be decided.*
-
-| Phase | Focus | Dates | Status |
-|---|---|---|---|
-| 1 | Foundations: network basics, OSI, Ethernet, IPv4, subnetting, VLSM, IPv6, IOS | Dec 9 – Jan 5 | 🔄 In progress |
-| 2 | CCNA core: VLAN, STP, EtherChannel, inter-VLAN, routing, OSPF, FHRP, DHCP, NAT, ACL | Jan 6 – Mar 2 | ⏳ Next |
-| 3 | Project 1 (Small Office Network), CV and first applications | Mar 3 – Mar 16 | ⏳ Planned |
-| 4 | Troubleshooting, Wireshark, Linux, wireless, network management, security | Mar 17 – Apr 20 | ⏳ Planned |
-| 5 | Project 2 (Multi-VLAN Network) | Apr 21 – May 4 | ⏳ Planned |
-| 6 |  AWS networking (VPC, routing, load balancers) and Project 3 | May 5 – Jun 15 | ⏳ Planned |
-| 7 | CCNA v2.0 topics (automation, AI, network operations) and practice-test checkpoint | Jun 16 – Jul 6 | ⏳ Planned |
-
----
-
-## 📁 Projects
-
-| Project | Skills | Status |
-|---|---|---|
-| Small Office Network | VLAN, DHCP, routing, NAT, ACL | ⏳ Planned  |
-| Multi-VLAN Network | Trunking, inter-VLAN routing, OSPF, ACL | ⏳ Planned  |
-| AWS VPC Architecture | Subnets, route tables, NAT gateway, ALB | ⏳ Planned  |
-
-Each project will have a topology diagram, configs, screenshots and a problems/solutions write-up.
-
----
-
 ## 🌍 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/k-m-s-p-k-kangara-7245b6335/)
